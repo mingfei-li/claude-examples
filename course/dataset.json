@@ -1,0 +1,17 @@
+[
+  {
+    "task": "Create a JSON configuration for an AWS Lambda function that processes S3 bucket events and logs the event details",
+    "format": "json",
+    "success_criteria": "JSON must include lambda function name, runtime, handler, IAM role, and S3 event trigger configuration"
+  },
+  {
+    "task": "Write a Python function to retrieve specific tags from an EC2 instance using boto3",
+    "format": "python",
+    "success_criteria": "Function should accept an instance ID and return a dictionary of tags, handle potential boto3 errors gracefully"
+  },
+  {
+    "task": "Create a regex pattern to validate AWS resource names (e.g. S3 bucket names or IAM role names)",
+    "format": "regex",
+    "success_criteria": "Regex must enforce lowercase alphanumeric characters, allow hyphens, start and end with a letter, and be between 3-63 characters long"
+  }
+]
