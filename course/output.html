@@ -1,0 +1,205 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Prompt Evaluation Report</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                line-height: 1.6;
+                margin: 0;
+                padding: 20px;
+                color: #333;
+            }
+            .header {
+                background-color: #f0f0f0;
+                padding: 20px;
+                border-radius: 5px;
+                margin-bottom: 20px;
+            }
+            .summary-stats {
+                display: flex;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+            .stat-box {
+                background-color: #fff;
+                border-radius: 5px;
+                padding: 15px;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+                flex-basis: 30%;
+                min-width: 200px;
+            }
+            .stat-value {
+                font-size: 24px;
+                font-weight: bold;
+                margin-top: 5px;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-top: 20px;
+            }
+            th {
+                background-color: #4a4a4a;
+                color: white;
+                text-align: left;
+                padding: 12px;
+            }
+            td {
+                padding: 10px;
+                border-bottom: 1px solid #ddd;
+                vertical-align: top;
+            }
+            tr:nth-child(even) {
+                background-color: #f9f9f9;
+            }
+            .output-cell {
+                white-space: pre-wrap;
+            }
+            .score {
+                font-weight: bold;
+                padding: 5px 10px;
+                border-radius: 3px;
+                display: inline-block;
+            }
+            .score-high {
+                background-color: #c8e6c9;
+                color: #2e7d32;
+            }
+            .score-medium {
+                background-color: #fff9c4;
+                color: #f57f17;
+            }
+            .score-low {
+                background-color: #ffcdd2;
+                color: #c62828;
+            }
+            .output {
+                overflow: auto;
+                white-space: pre-wrap;
+            }
+
+            .output pre {
+                background-color: #f5f5f5;
+                border: 1px solid #ddd;
+                border-radius: 4px;
+                padding: 10px;
+                margin: 0;
+                font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+                font-size: 14px;
+                line-height: 1.4;
+                color: #333;
+                box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+                overflow-x: auto;
+                white-space: pre-wrap; 
+                word-wrap: break-word; 
+            }
+
+            td {
+                width: 20%;
+            }
+            .score-col {
+                width: 80px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Prompt Evaluation Report</h1>
+            <div class="summary-stats">
+                <div class="stat-box">
+                    <div>Total Test Cases</div>
+                    <div class="stat-value">4</div>
+                </div>
+                <div class="stat-box">
+                    <div>Average Score</div>
+                    <div class="stat-value">9.0 / 10</div>
+                </div>
+                <div class="stat-box">
+                    <div>Pass Rate (≥7)</div>
+                    <div class="stat-value">100.0%</div>
+                </div>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Scenario</th>
+                    <th>Prompt Inputs</th>
+                    <th>Solution Criteria</th>
+                    <th>Output</th>
+                    <th>Score</th>
+                    <th>Reasoning</th>
+                </tr>
+            </thead>
+            <tbody>
+    
+            <tr>
+                <td>Extract topics from a dense psychology research paper discussing cognitive biases and decision-making processes</td>
+                <td class="prompt-inputs"><strong>content:</strong> Cognitive biases significantly influence decision-making processes across various domains of human behavior. The confirmation bias, where individuals preferentially seek information that validates their pre-existing beliefs, can lead to systematic errors in judgment. Moreover, the availability heuristic demonstrates how people tend to overestimate the likelihood of events based on their immediate recall, potentially distorting risk assessment and strategic planning in both personal and professional contexts.</td>
+                <td class="criteria">• Correctly identify key psychological concepts mentioned<br>• Extract topics as a JSON array of unique, descriptive strings</td>
+                <td class="output"><pre>["Cognitive Biases", "Confirmation Bias", "Decision-Making", "Availability Heuristic", "Judgment Errors", "Risk Assessment"]</pre></td>
+                <td class="score-col"><span class="score score-high">9</span></td>
+                <td class="reasoning">The solution successfully extracts the core topics from the scholarly text, meeting all mandatory requirements. The topics are unique, descriptive, and directly reflect the content's key psychological concepts. The JSON array is correctly formatted and contains no extraneous information.</td>
+            </tr>
+        
+            <tr>
+                <td>Extract topics from a historical analysis article about climate change impacts on ancient civilizations</td>
+                <td class="prompt-inputs"><strong>content:</strong> Archaeological evidence suggests that climate change played a critical role in the decline of several ancient civilizations. The Akkadian Empire in Mesopotamia, for instance, experienced a severe drought period around 2200 BCE that dramatically reduced agricultural productivity. Paleoclimatological studies reveal significant shifts in rainfall patterns and temperature fluctuations that likely contributed to societal collapse, demonstrating the complex interactions between environmental conditions and human social structures.</td>
+                <td class="criteria">• Correctly identify key topics related to climate change and historical analysis<br>• Extract topics as a JSON array of strings<br>• Capture both broad and specific thematic elements from the text</td>
+                <td class="output"><pre>[
+    "Climate change",
+    "Archaeological evidence",
+    "Ancient civilizations",
+    "Akkadian Empire",
+    "Paleoclimatology",
+    "Drought impacts",
+    "Environmental conditions",
+    "Social collapse"
+]</pre></td>
+                <td class="score-col"><span class="score score-high">9</span></td>
+                <td class="reasoning">The solution fully meets the mandatory requirements by providing a JSON array of string topics that accurately reflect the text's key themes. The topics cover the main concepts of climate change, archaeological analysis, and historical societal impacts. While there are minor areas for potential refinement, the solution effectively extracts the core topics from the passage.</td>
+            </tr>
+        
+            <tr>
+                <td>Extract topics from a bioengineering journal excerpt exploring CRISPR gene editing techniques</td>
+                <td class="prompt-inputs"><strong>content:</strong> Recent advancements in CRISPR-Cas9 gene editing have revolutionized biomedical research, offering unprecedented precision in genetic modification. Researchers can now target specific DNA sequences with remarkable accuracy, enabling potential treatments for genetic disorders like sickle cell anemia and muscular dystrophy. The technique involves using guide RNA to direct the Cas9 enzyme to make precise cuts in DNA, allowing for targeted gene insertions, deletions, or modifications that could fundamentally transform genetic therapy approaches.</td>
+                <td class="criteria">• Correctly identify core biomedical topics related to CRISPR technology<br>• Capture key concepts mentioned in the passage<br>• Represent topics as a valid JSON array of strings</td>
+                <td class="output"><pre>[
+    "CRISPR-Cas9 Gene Editing",
+    "Genetic Modification Technology", 
+    "Biomedical Research Advancements",
+    "Genetic Disorder Treatment",
+    "DNA Sequence Targeting"
+]</pre></td>
+                <td class="score-col"><span class="score score-high">9</span></td>
+                <td class="reasoning">The solution successfully extracts core topics from the passage about CRISPR technology, representing the key scientific and medical concepts mentioned. It meets all mandatory requirements by providing a clean JSON array of topic strings that accurately reflect the text's content.</td>
+            </tr>
+        
+            <tr>
+                <td>Extract topics from an interdisciplinary scholarly paper examining the intersection of artificial intelligence and ethics</td>
+                <td class="prompt-inputs"><strong>content:</strong> The ethical implications of artificial intelligence (AI) have become increasingly complex as machine learning systems grow more sophisticated. Researchers argue that AI decision-making processes raise profound moral questions about algorithmic bias, transparency, and potential unintended consequences. Specifically, neural networks trained on historical data can perpetuate systemic inequalities, while autonomous systems challenge traditional notions of accountability and human agency in critical domains such as healthcare, criminal justice, and financial services.</td>
+                <td class="criteria">• Correctly identify 3-5 key topics from the text<br>• Represent topics as a valid JSON array of strings<br>• Capture the interdisciplinary nature of AI and ethics</td>
+                <td class="output"><pre>[
+    "Ethical Implications of AI",
+    "Machine Learning Ethics",
+    "Algorithmic Bias",
+    "AI Decision-Making",
+    "Systemic Inequalities in AI",
+    "AI Accountability",
+    "Autonomous Systems"
+]</pre></td>
+                <td class="score-col"><span class="score score-high">9</span></td>
+                <td class="reasoning">The solution successfully extracts meaningful topics from the text, representing the complex ethical landscape of AI. It meets all mandatory requirements by providing a clean JSON array of topic strings that capture the core themes of algorithmic ethics, systemic bias, and technological accountability.</td>
+            </tr>
+        
+            </tbody>
+        </table>
+    </body>
+    </html>
+    

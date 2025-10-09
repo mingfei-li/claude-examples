@@ -1,0 +1,69 @@
+[
+  {
+    "output": "[\"Cognitive Biases\", \"Confirmation Bias\", \"Decision-Making\", \"Availability Heuristic\", \"Judgment Errors\", \"Risk Assessment\"]",
+    "test_case": {
+      "prompt_inputs": {
+        "content": "Cognitive biases significantly influence decision-making processes across various domains of human behavior. The confirmation bias, where individuals preferentially seek information that validates their pre-existing beliefs, can lead to systematic errors in judgment. Moreover, the availability heuristic demonstrates how people tend to overestimate the likelihood of events based on their immediate recall, potentially distorting risk assessment and strategic planning in both personal and professional contexts."
+      },
+      "solution_criteria": [
+        "Correctly identify key psychological concepts mentioned",
+        "Extract topics as a JSON array of unique, descriptive strings"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Extract topics from a dense psychology research paper discussing cognitive biases and decision-making processes"
+    },
+    "score": 9,
+    "reasoning": "The solution successfully extracts the core topics from the scholarly text, meeting all mandatory requirements. The topics are unique, descriptive, and directly reflect the content's key psychological concepts. The JSON array is correctly formatted and contains no extraneous information."
+  },
+  {
+    "output": "[\n    \"Climate change\",\n    \"Archaeological evidence\",\n    \"Ancient civilizations\",\n    \"Akkadian Empire\",\n    \"Paleoclimatology\",\n    \"Drought impacts\",\n    \"Environmental conditions\",\n    \"Social collapse\"\n]",
+    "test_case": {
+      "prompt_inputs": {
+        "content": "Archaeological evidence suggests that climate change played a critical role in the decline of several ancient civilizations. The Akkadian Empire in Mesopotamia, for instance, experienced a severe drought period around 2200 BCE that dramatically reduced agricultural productivity. Paleoclimatological studies reveal significant shifts in rainfall patterns and temperature fluctuations that likely contributed to societal collapse, demonstrating the complex interactions between environmental conditions and human social structures."
+      },
+      "solution_criteria": [
+        "Correctly identify key topics related to climate change and historical analysis",
+        "Extract topics as a JSON array of strings",
+        "Capture both broad and specific thematic elements from the text"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Extract topics from a historical analysis article about climate change impacts on ancient civilizations"
+    },
+    "score": 9,
+    "reasoning": "The solution fully meets the mandatory requirements by providing a JSON array of string topics that accurately reflect the text's key themes. The topics cover the main concepts of climate change, archaeological analysis, and historical societal impacts. While there are minor areas for potential refinement, the solution effectively extracts the core topics from the passage."
+  },
+  {
+    "output": "[\n    \"CRISPR-Cas9 Gene Editing\",\n    \"Genetic Modification Technology\", \n    \"Biomedical Research Advancements\",\n    \"Genetic Disorder Treatment\",\n    \"DNA Sequence Targeting\"\n]",
+    "test_case": {
+      "prompt_inputs": {
+        "content": "Recent advancements in CRISPR-Cas9 gene editing have revolutionized biomedical research, offering unprecedented precision in genetic modification. Researchers can now target specific DNA sequences with remarkable accuracy, enabling potential treatments for genetic disorders like sickle cell anemia and muscular dystrophy. The technique involves using guide RNA to direct the Cas9 enzyme to make precise cuts in DNA, allowing for targeted gene insertions, deletions, or modifications that could fundamentally transform genetic therapy approaches."
+      },
+      "solution_criteria": [
+        "Correctly identify core biomedical topics related to CRISPR technology",
+        "Capture key concepts mentioned in the passage",
+        "Represent topics as a valid JSON array of strings"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Extract topics from a bioengineering journal excerpt exploring CRISPR gene editing techniques"
+    },
+    "score": 9,
+    "reasoning": "The solution successfully extracts core topics from the passage about CRISPR technology, representing the key scientific and medical concepts mentioned. It meets all mandatory requirements by providing a clean JSON array of topic strings that accurately reflect the text's content."
+  },
+  {
+    "output": "[\n    \"Ethical Implications of AI\",\n    \"Machine Learning Ethics\",\n    \"Algorithmic Bias\",\n    \"AI Decision-Making\",\n    \"Systemic Inequalities in AI\",\n    \"AI Accountability\",\n    \"Autonomous Systems\"\n]",
+    "test_case": {
+      "prompt_inputs": {
+        "content": "The ethical implications of artificial intelligence (AI) have become increasingly complex as machine learning systems grow more sophisticated. Researchers argue that AI decision-making processes raise profound moral questions about algorithmic bias, transparency, and potential unintended consequences. Specifically, neural networks trained on historical data can perpetuate systemic inequalities, while autonomous systems challenge traditional notions of accountability and human agency in critical domains such as healthcare, criminal justice, and financial services."
+      },
+      "solution_criteria": [
+        "Correctly identify 3-5 key topics from the text",
+        "Represent topics as a valid JSON array of strings",
+        "Capture the interdisciplinary nature of AI and ethics"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Extract topics from an interdisciplinary scholarly paper examining the intersection of artificial intelligence and ethics"
+    },
+    "score": 9,
+    "reasoning": "The solution successfully extracts meaningful topics from the text, representing the complex ethical landscape of AI. It meets all mandatory requirements by providing a clean JSON array of topic strings that capture the core themes of algorithmic ethics, systemic bias, and technological accountability."
+  }
+]
